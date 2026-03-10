@@ -1,0 +1,18 @@
+
+[
+    {
+        "id": 1,
+        "title": "Do homework",
+        "description": "Finish React State Management assignment"
+    },
+    {
+        "id": 2,
+        "title": "Put away the laundry",
+        "description": "Fold the laundry and put it away, and also hang up items"
+    },
+    {
+        "id": 3,
+        "title": "Meal prep lunches",
+        "description": "Make Trader Joes orange chicken"
+    }
+]
